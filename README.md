@@ -490,6 +490,3 @@ The project builds upon established research in instance segmentation, including
 
 ##
 
----
-
-mentation.
