@@ -1,0 +1,22 @@
+﻿infer:
+  batch_size: 2
+  score_thr_eval: 0.05
+  box_nms: 0.7
+  mask_nms: 0.5
+  max_det: 100
+  min_area: 20
+  mask_thr: 0.5
+  fuse_iou: 0.5
+  fuse_min_score: 0.05
+  drop_frac: 0.5
+  thr_grid: [0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+  selected_thr: 0.50
+  passes:
+    - [1024, id]
+    - [1024, h]
+    - [1024, v]
+    - [1024, hv]
+    - [1280, id]
+    - [1280, hv]
+    - [1536, id]
+    - [1536, hv]

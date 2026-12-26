@@ -1,0 +1,32 @@
+﻿data:
+  ann_name: MAGFiLO_1.0_Annotations_kaggle2026_train.json
+  seed: 42
+  val_frac: 0.20
+  min_size: 1024
+  max_size: 1333
+  hflip: true
+  vflip: true
+  workers: 4
+model:
+  backbone: resnet50_coco
+  use_sem: true
+  info_flow: true
+  stage_iou: [0.5, 0.6, 0.7]
+  stage_w: [1.0, 0.5, 0.25]
+  sem_w: 1.0
+  sem_fg_w: 3.0
+  mask_pool: 14
+  anchor_sizes: [[16, 24], [32, 48], [64, 96], [128, 192], [256, 384]]
+  anchor_ratios: [0.25, 0.5, 1.0, 2.0, 4.0]
+train:
+  batch_size: 2
+  epochs: 12
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  warmup: 200
+  clip_grad: 10.0
+  amp: true
+  val_every: 3
+  time_limit_h: 10.0
+  resume: true
+  out_dir: outputs/htc_filament
